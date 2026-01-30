@@ -30,7 +30,7 @@ if context and question and submit_btn:
         result = qa_model(question=question,context=context)
 
         st.success(result['answer'])
-        st.metric(result['score'])
+
 
 else:
     st.markdown("Invalid Input.....")
